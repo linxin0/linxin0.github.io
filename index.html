@@ -12,6 +12,18 @@
 <link rel="stylesheet" type="text/css" href="stylesheet.css">
 <link rel="icon"
 href="data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 100 100%22><text y=%22.9em%22 font-size=%2290%22></text></svg>">
+<style>
+#service + table .venues span { display: inline-block; }
+#pixelmatte .paper-details {
+  display: grid;
+  grid-template-columns: 40% 60%;
+  align-items: center;
+}
+@media (max-width: 600px) {
+  #pixelmatte .paper-details, #pixelmatte .section-content { display: block; }
+  #pixelmatte .paper-text { padding: 0 16px 14px; }
+}
+</style>
 </head>
 
 <body>
@@ -143,6 +155,30 @@ Selected Publications
 <table class="content-table">
 <tbody>
 
+
+<tr class="highlight-paper" id="pixelmatte">
+<td colspan="2">
+<div class="paper-details">
+<a class="section-content" href="https://white-yc.github.io/pixelmatte/">
+<img src="https://white-yc.github.io/pixelmatte/static/images/teaser.jpg" class="pub-image" width="2200" height="810" style="width:100%;height:auto" alt="PixelMatte inputs, predicted alpha mattes and close-ups of fine details">
+</a>
+<div class="paper-text">
+<papertitle>High-Fidelity Image Matting with Pixel-Space Diffusion Transformers</papertitle>
+<br>
+Baihan Yang, <u>Xin Lin</u> <strong>(Project Leader)</strong>, Yufan Wei, Baiang Li, Yuheng Liu, Juanxi Tian, Xiaohui Xie, Truong Nguyen
+<br>
+<em>arXiv 2026</em>
+<br>
+<a href="https://white-yc.github.io/pixelmatte/">Project Page</a> /
+<a href="https://arxiv.org/pdf/2611.34929v1">arXiv</a> /
+<a href="https://github.com/White-YC/pixelmatte">GitHub</a>
+<a href="https://github.com/White-YC/pixelmatte" style="vertical-align:middle;display:inline-block;line-height:0">
+<img src="https://img.shields.io/github/stars/White-YC/pixelmatte?style=social&amp;label=Stars" alt="PixelMatte GitHub Stars" height="20">
+</a>
+</div>
+</div>
+</td>
+</tr>
 
 <tr class="highlight-paper">
 <td style="padding:10px 20px;width:40%;vertical-align:middle">
@@ -371,30 +407,69 @@ Yinjie Lei
 </tbody>
 </table>
 
-<!-- Service -->
-<table
-class="section-table">
+<!-- Talks -->
+<table class="section-table" id="talks">
 <tbody>
 <tr>
-<td class="section-heading">
-Service
+<td class="section-heading">Talks</td>
+</tr>
+</tbody>
+</table>
+
+<table class="content-table">
+<tbody>
+<tr>
+<td class="section-content">
+<strong>June 2026</strong> &middot; Keynote at the <a href="https://sites.google.com/view/omnicv2026/program">OmniCV Workshop</a>, CVPR 2026, Denver
+<br>
+<em>Towards Panoramic Spatial Intelligence: Learning from 360° Worlds</em>
+</td>
+</tr>
+<tr>
+<td class="section-content">
+<strong>March 2026</strong> &middot; <a href="https://www.shlab.org.cn/news/5444240">2nd Pujiang AI Academic Annual Meeting</a> (第二届浦江AI学术年会), Shanghai
 </td>
 </tr>
 </tbody>
 </table>
-<table
-class="content-table">
+
+<!-- Service -->
+<table class="section-table" id="service">
 <tbody>
 <tr>
+<td class="section-heading">Service</td>
+</tr>
+</tbody>
+</table>
+
+<table class="content-table">
+<tbody>
 <tr>
-<td style="padding:5px 50px;width:100%;vertical-align:middle">
-<honor_strong> Conference Reviewer: CVPR’2026, AAAI’2026, NeurIPS’2025, 2024, ICLR’2025, 2026, ECCV’2024, ACM MM’2023, 2024 </a><honor_strong>.
+<td class="section-content">
+<strong>Co-organizer of two CVPR 2027 workshops</strong>
+<ul style="margin:5px 0 0;padding-left:20px">
+<li>From World Generation Toward World Intelligence? Building, Evaluating, and Using World Models</li>
+<li><a href="https://pixgen-workshop.github.io/">PixGen: Rethinking the Generation Space for Visual Generative Models</a></li>
+</ul>
 </td>
 </tr>
 <tr>
+<td class="section-content">
+<strong>Conference Reviewer</strong>
+<div class="venues">
+<span>CVPR (2026, 2027)</span>,
+<span>AAAI (2026, 2027)</span>,
+<span>NeurIPS (2024, 2025, 2026)</span>,
+<span>ICLR (2025, 2026, 2027)</span>,
+<span>ECCV (2024, 2026)</span>,
+<span>ACM MM (2023, 2024, 2027)</span>
+</div>
+</td>
+</tr>
 <tr>
-<td style="padding:5px 50px;width:100%;vertical-align:middle">
-<honor_strong> Journal Reviewer for IJCV, Information Fusion</a><honor_strong>.
+<td class="section-content">
+<strong>Journal Reviewer</strong><br>
+IJCV, Information Fusion, Knowledge-Based Systems (KBS)
 </td>
 </tr>
 </tbody>
