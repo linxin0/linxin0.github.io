@@ -14,14 +14,14 @@
 href="data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 100 100%22><text y=%22.9em%22 font-size=%2290%22></text></svg>">
 <style>
 #service + table .venues span { display: inline-block; }
-#pixelmatte .paper-details {
+:is(#pixelmatte, #rscp2gan) .paper-details {
   display: grid;
   grid-template-columns: 40% 60%;
   align-items: center;
 }
 @media (max-width: 600px) {
-  #pixelmatte .paper-details, #pixelmatte .section-content { display: block; }
-  #pixelmatte .paper-text { padding: 0 16px 14px; }
+  :is(#pixelmatte, #rscp2gan) .paper-details, :is(#pixelmatte, #rscp2gan) .section-content { display: block; }
+  :is(#pixelmatte, #rscp2gan) .paper-text { padding: 0 16px 14px; }
 }
 </style>
 </head>
@@ -237,43 +237,13 @@ Yuheng Liu, <u>Xin Lin</u>, Xinke Li, Baihan Yang, Chen Wang, Kalyan Sunkavalli,
 </td>
 </tr>
 
-<tr>
-<td style="padding:10px 20px;width:40%;vertical-align:middle">
-<img src="figs/publications/ddgs.pdf" class="pub-image" height="135">
-</td>
-<td width="60%" valign="middle">
-<!-- heading -->
-<papertitle>D&sup2;GS: Depth-and-Density Guided Gaussian Splatting for Stable and Accurate Sparse-View Reconstruction
-</papertitle>
-<!-- authors -->
-<br>
-Meixi Song*,
-<u>Xin Lin*</u>,
-Dizhe Zhang,
-Haodong Li,
-Xiangtai Li,
-Bo Du,
-Lu Qi
-<!-- conference & date -->
-<br>
-<em>ICLR 2026
-<br>
-<!-- links -->
-<a href="https://insta360-research-team.github.io/DDGS-website/">project page</a> /
-<a href="https://arxiv.org/pdf/2510.08566">arXiv</a> /
-<a href="https://github.com/Insta360-Research-Team/DDGS">Github</a>
-
-<a href="https://github.com/Insta360-Research-Team/DDGS" style="text-decoration: none; vertical-align: text-bottom; display: inline-block;">
-<img src="https://img.shields.io/github/stars/Insta360-Research-Team/DDGS?style=social&label=Stars" alt="GitHub Stars" style="height: 20px;">
+<tr id="rscp2gan">
+<td colspan="2">
+<div class="paper-details">
+<a class="section-content" href="https://arxiv.org/pdf/2408.09241#page=6">
+<img src="figs/publications/rscp2gan-sc.png" class="pub-image" width="1239" height="716" style="width:100%;height:auto" alt="RSCP²GAN self-collaboration strategy with alternating restoration and prompt learning">
 </a>
-</td>
-</tr>
-
-<tr>
-<td style="padding:10px 20px;width:40%;vertical-align:middle">
-<img src="figs/publications/TPAMI.png" class="pub-image" height="135">
-</td>
-<td width="60%" valign="middle">
+<div class="paper-text">
 <!-- heading -->
 <papertitle>Re-boosting Self-Collaboration Parallel Prompt GAN for Unsupervised Image Restoration
 </papertitle>
@@ -288,64 +258,13 @@ Lu Qi,
 Ming-Hsuan Yang
 <!-- conference & date -->
 <br>
-<em>TPAMI 2025
+<em>TPAMI 2025</em>
 <br>
 <!-- links -->
 <a href="https://github.com/linxin0/RSCP2GAN">code & project page</a>
 / <a href="https://arxiv.org/pdf/2408.09241">arXiv</a>
-</td>
-</tr>
-
-<tr>
-<td style="padding:10px 20px;width:40%;vertical-align:middle">
-<img src="files/Pub/HQGS.png" class="pub-image" height="135">
-</td>
-<td width="60%" valign="middle">
-<!-- heading -->
-<papertitle> HQGS: High-Quality Novel View Synthesis with Gaussian Splatting in Degraded Scenes
-</papertitle>
-<!-- authors -->
-<br>
-<u>Xin Lin*</u>,
-Shi Luo*,
-Xiaojun Shan,
-Xiaoyu Zhou,
-Chao Ren,
-Lu Qi,
-Ming-Hsuan Yang,
-Nuno Vasconcelos.
-<!-- conference & date -->
-<br>
-<em>ICLR 2025
-<br>
-<!-- links -->
-<a href="">code & project page</a>
-/ <a href="https://openreview.net/forum?id=25Zlvl7JxW&referrer=%5BAuthor%20Console%5D(%2Fgroup%3Fid%3DICLR.cc%2F2025%2FConference%2FAuthors%23your-submissions)">Poster</a>
-</td>
-</tr>
-
-<tr>
-<td style="padding:10px 20px;width:40%;vertical-align:middle">
-<img src="figs/publications/scpgabnet.png" class="pub-image" height="135">
-</td>
-<td width="60%" valign="middle">
-<!-- heading -->
-<papertitle>Unsupervised Image Denoising in Real-World Scenarios via Self-Collaboration Parallel Generative Adversarial Branches
-</papertitle>
-<!-- authors -->
-<br>
-<u>Xin Lin</u>,
-Chao Ren,
-Xiao Liu,
-Jie Huang,
-Yinjie Lei
-<!-- conference & date -->
-<br>
-<em>ICCV</em>, 2023
-<br>
-<!-- links -->
-<a href="https://github.com/linxin0/SCPGabNet">code & project page</a>
-/ <a href="https://openaccess.thecvf.com/content/ICCV2023/papers/Lin_Unsupervised_Image_Denoising_in_Real-World_Scenarios_via_Self-Collaboration_Parallel_Generative_ICCV_2023_paper.pdf">Poster</a>
+</div>
+</div>
 </td>
 </tr>
 
